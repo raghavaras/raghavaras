@@ -30,3 +30,5 @@
 ## Contact
 
 Based near Geneva on the French side · Swiss G permit · Fluent in French and English
+
+[LinkedIn](https://www.linkedin.com/in/raghav-aras-6021159)
