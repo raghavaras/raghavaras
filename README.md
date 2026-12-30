@@ -30,5 +30,3 @@
 ## Contact
 
 Based near Geneva on the French side · Swiss G permit · Fluent in French and English
-
-[LinkedIn URL]
